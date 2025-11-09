@@ -1,0 +1,2 @@
+if do while auto
+break else number register
